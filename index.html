@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="Studio Kalafrio — tatuagem e piercing em Pelotas, RS. Conheça o estúdio, a equipe e solicite seu orçamento.">
+  <meta name="description" content="Studio Kalafrio — tatuagem e piercing em Pelotas, RS. Conheça o estúdio e solicite seu orçamento.">
   <meta name="color-scheme" content="dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-  <title>Studio Kalafrio — Tattoo & Piercing · Pelotas</title>
+  <title>Kalafrio — Tattoo & Piercing · Pelotas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Pirata+One&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink:#090909; --ink-2:#11100f; --panel:#171513; --paper:#e9e3d9;
-      --paper-dim:#b8b0a5; --muted:#8e8880; --line:rgba(233,227,217,.17);
-      --line-dark:rgba(9,9,9,.16); --wine:#762c39; --wine-bright:#a64b58;
-      --white:#f6f2eb; --max:1380px; --gutter:clamp(22px,5.2vw,84px);
-      --ease:cubic-bezier(.22,.72,.2,1); --serif:"Playfair Display",Georgia,serif;
-      --sans:"DM Sans",Arial,sans-serif; --gothic:"Pirata One",serif;
+      --ink:#07090d; --ink-2:#0d1118; --panel:#121923; --paper:#f2f5f8;
+      --paper-dim:#aeb8c4; --muted:#7f8c9b; --line:rgba(221,232,243,.18);
+      --line-dark:rgba(7,9,13,.18); --wine:#2167a5; --wine-bright:#79c4f5;
+      --white:#ffffff; --max:1380px; --gutter:clamp(22px,5.2vw,84px);
+      --ease:cubic-bezier(.22,.72,.2,1); --serif:"DM Sans",Arial,sans-serif;
+      --sans:"DM Sans",Arial,sans-serif; --gothic:"DM Sans",Arial,sans-serif;
     }
     *,*::before,*::after{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--ink)}
@@ -68,7 +68,7 @@
     .nav-cta{min-height:43px;padding:0 16px;font-size:9px}
     .menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);background:transparent;color:var(--paper);place-items:center}
     .hero{position:relative;min-height:min(850px,calc(100svh - 117px));display:flex;align-items:center;overflow:hidden;background:#0b0a09}
-    .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 48%,rgba(118,44,57,.24),transparent 34%),linear-gradient(90deg,#090909 0%,rgba(9,9,9,.94) 44%,rgba(9,9,9,.38) 100%);z-index:1;pointer-events:none}
+    .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 48%,rgba(33,103,165,.24),transparent 34%),linear-gradient(90deg,#090909 0%,rgba(9,9,9,.94) 44%,rgba(9,9,9,.38) 100%);z-index:1;pointer-events:none}
     .hero-art{position:absolute;inset:0 0 0 39%;opacity:.9;overflow:hidden}
     .hero-art svg{width:100%;height:100%;object-fit:cover}
     .hero-grain{position:absolute;inset:0;z-index:2;opacity:.1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
@@ -94,7 +94,7 @@
     .marquee-track span{display:flex;align-items:center;gap:38px}
     .marquee-track i{font:normal 15px var(--sans);opacity:.7}
     .studio-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(50px,9vw,140px);align-items:center}
-    .studio-visual{position:relative;min-height:570px;background:#171411;overflow:hidden}
+    .studio-visual{position:relative;min-height:570px;background:#101821;overflow:hidden}
     .studio-visual::before{content:"";position:absolute;inset:18px;border:1px solid rgba(233,227,217,.24);z-index:2;pointer-events:none}
     .studio-visual svg{position:absolute;inset:0;width:100%;height:100%}
     .visual-caption{position:absolute;z-index:3;left:35px;bottom:35px;color:var(--paper);font:italic 18px var(--serif)}
@@ -111,8 +111,8 @@
     .manifesto-note{grid-column:2;margin-top:30px;max-width:400px;color:#6c655e;font-size:13px}
     .artists-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);margin-top:55px}
     .artist-card{position:relative;min-height:270px;padding:30px;background:var(--paper);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:background .35s var(--ease),color .35s var(--ease)}
-    .artist-card::after{content:"";position:absolute;width:190px;height:190px;right:-55px;bottom:-90px;border:1px solid rgba(118,44,57,.25);border-radius:50%;box-shadow:0 0 0 15px rgba(118,44,57,.035),0 0 0 30px rgba(118,44,57,.025);transition:transform .5s var(--ease)}
-    .artist-card:hover{background:#171311;color:var(--paper)}
+    .artist-card::after{content:"";position:absolute;width:190px;height:190px;right:-55px;bottom:-90px;border:1px solid rgba(33,103,165,.25);border-radius:50%;box-shadow:0 0 0 15px rgba(33,103,165,.035),0 0 0 30px rgba(33,103,165,.025);transition:transform .5s var(--ease)}
+    .artist-card:hover{background:#111a25;color:var(--paper)}
     .artist-card:hover::after{transform:scale(1.3) rotate(30deg)}
     .artist-number{font:italic 16px var(--serif);color:var(--wine)}
     .artist-name{position:relative;z-index:1;font:500 clamp(2rem,3vw,3.2rem)/1 var(--serif);letter-spacing:-.04em}
@@ -129,10 +129,10 @@
     .gallery-tile{position:relative;min-height:250px;background:#d6cec2;overflow:hidden;isolation:isolate}
     .gallery-tile:nth-child(1),.gallery-tile:nth-child(4){grid-column:span 5;min-height:430px}
     .gallery-tile:nth-child(2),.gallery-tile:nth-child(3){grid-column:span 7;min-height:320px}
-    .gallery-art{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(145deg,#d9d0c4,#a89e91);color:#28211d}
+    .gallery-art{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(145deg,#d9d0c4,#a89e91);color:#172331}
     .gallery-art svg{width:75%;height:85%;opacity:.9;transition:transform .7s var(--ease)}
     .gallery-tile:hover .gallery-art svg{transform:scale(1.06) rotate(-3deg)}
-    .gallery-caption{position:absolute;z-index:2;left:18px;right:18px;bottom:17px;display:flex;align-items:center;justify-content:space-between;color:#201b17;font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .gallery-caption{position:absolute;z-index:2;left:18px;right:18px;bottom:17px;display:flex;align-items:center;justify-content:space-between;color:#101820;font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
     .gallery-caption span:last-child{font:italic 14px var(--serif);letter-spacing:0;text-transform:none}
     .gallery-disclaimer{margin-top:20px;color:#777068;font-size:11px}
     .piercing-section{background:#12100f}
@@ -149,7 +149,7 @@
     .process-step span{font:italic 18px var(--serif);color:var(--wine)}
     .process-step h3{margin:14px 0 8px;font:500 23px var(--serif)}
     .process-step p{margin:0;color:#6d655e;font-size:12px;line-height:1.7}
-    .quote-section{background:#1b1514;overflow:hidden}
+    .quote-section{background:#101923;overflow:hidden}
     .quote-section::after{content:"K";position:absolute;right:-.04em;bottom:-.43em;font:55vw/.8 var(--gothic);color:rgba(233,227,217,.025);pointer-events:none}
     .quote-layout{position:relative;z-index:1;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(45px,9vw,130px)}
     .quote-aside h2{margin:25px 0;font:500 clamp(3.5rem,7vw,7rem)/.92 var(--serif);letter-spacing:-.06em}
@@ -163,7 +163,7 @@
     .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--wine-bright);outline:none}
     .field input::placeholder,.field textarea::placeholder{color:#746c64}
     .field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23b8aea4' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right center}
-    .field select option{background:#171311;color:var(--paper)}
+    .field select option{background:#111a25;color:var(--paper)}
     .field textarea{min-height:100px;resize:vertical}
     .file-field input{padding:12px 0;font-size:11px}
     .file-note{color:#8b8177;font-size:10px;line-height:1.6}
@@ -250,6 +250,25 @@
       *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
       .js-motion .reveal{opacity:1;transform:none}
     }
+
+    /* Identidade Kalafrio: preto, branco e azul-claro. */
+    .brand-mark{border-color:rgba(121,196,245,.65);color:#79c4f5;font-weight:800;letter-spacing:-.08em}
+    .brand-word{font-weight:800;letter-spacing:-.04em}
+    .hero h1,.section-head h2,.studio-copy h2,.piercing-copy h2,.quote-aside h2,.contact-copy h2{font-weight:800;letter-spacing:-.075em}
+    .hero h1 .hero-second{color:#79c4f5}
+    .hero::before{background:radial-gradient(ellipse at 75% 48%,rgba(33,103,165,.32),transparent 36%),linear-gradient(90deg,#07090d 0%,rgba(7,9,13,.94) 44%,rgba(7,9,13,.34) 100%)}
+    .intro-band{background:#2167a5}
+    .section--paper{background:#f2f5f8}
+    .gallery-art{background:linear-gradient(145deg,#e9f1f7,#a9bed0);color:#172331}
+    .piercing-art{background:radial-gradient(circle at 50% 45%,#183a5d,#0b1119 60%)}
+    .hero-stamp{border-color:rgba(121,196,245,.68)}
+    .hero-stamp::before,.hero-stamp::after{border-color:rgba(121,196,245,.34)}
+    .artist-card{background:#f2f5f8}
+    .artist-card:hover{background:#111a25}
+    .button--wine{background:#2167a5;border-color:#2167a5}
+    .button--wine:hover{background:#79c4f5;border-color:#79c4f5;color:#07101a}
+    .eyebrow::before,.hero-note::before{background:#79c4f5}
+    .manifesto blockquote em,.display em,.studio-copy h2 em,.piercing-copy h2 em,.quote-aside h2 em,.contact-copy h2 em{color:#2167a5}
   </style>
 </head>
 <body>
@@ -265,7 +284,7 @@
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 17h18"/></svg>
       </button>
       <nav class="nav" id="mainNav" aria-label="Navegação principal">
-        <a href="#estudio">O estúdio</a><a href="#equipe">Artistas</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a><a href="#contato">Contato</a>
+        <a href="#estudio">O estúdio</a><a href="#equipe">Especialidades</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a><a href="#contato">Contato</a>
         <a class="button nav-cta" href="#orcamento">Solicitar orçamento <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></a>
       </nav>
     </div>
@@ -354,11 +373,11 @@
         </div>
         <div class="studio-copy reveal">
           <div class="eyebrow">O espaço</div>
-          <h2>Um lugar para transformar ideias em <em>arte.</em></h2>
-          <p>Um espaço limpo, reservado e pensado para você se sentir à vontade do primeiro traço até a cicatrização.</p>
-          <p>Materiais descartáveis, esterilização rigorosa e uma equipe com estilos variados: fineline, blackwork, oriental, realismo e muito mais. Também fazemos piercing.</p>
-          <a class="button button--outline" href="#equipe">Conheça os artistas <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></a>
-          <div class="studio-facts"><div><strong>9 artistas</strong><span>Equipe do estúdio</span></div><div><strong>2 expressões</strong><span>Tatuagem & piercing</span></div></div>
+          <h2>Um estúdio para transformar ideias em <em>presença.</em></h2>
+          <p>Um espaço profissional, reservado e pensado para entregar segurança, precisão e personalidade em cada atendimento.</p>
+          <p>Materiais descartáveis, esterilização rigorosa e atendimento direto para tatuagem e piercing. Cada projeto é pensado para combinar com a sua identidade.</p>
+          <a class="button button--outline" href="#equipe">Conheça o estúdio <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></a>
+          <div class="studio-facts"><div><strong>Atendimento direto</strong><span>Equipe Kalafrio</span></div><div><strong>2 especialidades</strong><span>Tattoo & piercing</span></div></div>
         </div>
       </div>
     </section>
@@ -377,10 +396,10 @@
     <section class="section" id="equipe">
       <div class="container">
         <div class="section-head">
-          <div><div class="eyebrow">Quem cria</div><h2>Conheça a <em>equipe.</em></h2></div>
-          <p>Nove artistas, diferentes olhares e formas de desenhar. Escolha quem conversa melhor com a ideia que você quer levar para a pele.</p>
+          <div><div class="eyebrow">Quem cria</div><h2>Conheça o <em>estúdio.</em></h2></div>
+          <p>Uma identidade forte, atendimento próximo e projetos pensados para marcar a sua história.</p>
         </div>
-        <div class="artists-grid" id="artistsGrid" aria-label="Artistas do Studio Kalafrio"></div>
+        <div class="artists-grid" id="artistsGrid" aria-label="Especialidades do Studio Kalafrio"></div>
       </div>
     </section>
 
@@ -388,7 +407,7 @@
       <div class="container">
         <div class="gallery-intro">
           <div><div class="eyebrow">Portfólio</div><h2 class="display" style="font-size:clamp(3rem,7vw,7rem);margin-top:18px">Arte que <em>permanece.</em></h2></div>
-          <p>Explore os estilos e escolha o artista para conversar sobre sua próxima tattoo. Os trabalhos reais serão publicados nesta galeria pelo estúdio.</p>
+          <p>Explore a linguagem visual do estúdio e fale com a equipe sobre sua próxima tattoo. A galeria será atualizada com os trabalhos oficiais do estúdio.</p>
         </div>
         <div class="filter-row" id="artistFilters" role="group" aria-label="Filtrar galeria por artista"></div>
         <div class="gallery-grid" id="galleryGrid" aria-live="polite">
@@ -439,12 +458,12 @@
         <div class="quote-aside reveal">
           <div class="eyebrow">Seu próximo projeto</div>
           <h2>Vamos tirar sua ideia do <em>papel?</em></h2>
-          <p>Conte um pouco sobre o que você imagina. Organize as informações para conversar com o artista escolhido.</p>
+          <p>Conte o que você imagina. A equipe organiza as informações e orienta você sobre o melhor caminho para o projeto.</p>
           <div class="quote-small">O valor e a disponibilidade são definidos após avaliação do projeto.</div>
         </div>
         <form class="quote-form reveal" id="quoteForm">
           <div class="form-row">
-            <div class="field"><label for="artist">Artista</label><select id="artist" name="artist" required><option value="">Escolha um profissional</option></select></div>
+            <div class="field"><label for="artist">Profissional</label><select id="artist" name="artist" required><option value="">Escolha uma especialidade</option></select></div>
             <div class="field"><label for="kind">Atendimento</label><select id="kind" name="kind" required><option value="">Selecione</option><option>Tatuagem</option><option>Piercing</option></select></div>
           </div>
           <div class="form-row">
@@ -466,7 +485,7 @@
       <div class="container contact-layout">
         <div class="contact-copy reveal">
           <div class="eyebrow">Visite o estúdio</div>
-          <h2>Vamos nos encontrar em <em>Pelotas.</em></h2>
+          <h2>A sua próxima tattoo começa em <em>Pelotas.</em></h2>
           <p>Fale com a equipe para confirmar o endereço completo, horários disponíveis e agendar seu atendimento.</p>
         </div>
         <div class="contact-data reveal">
@@ -485,14 +504,14 @@
       <div class="footer-top">
         <div class="footer-brand">
           <a class="brand" href="#inicio"><span class="brand-mark">K</span><span><span class="brand-word">Kalafrio</span><span class="brand-caption">Tattoo · Piercing studio</span></span></a>
-          <p>Uma ideia, um traço, uma história. Tatuagem e piercing em Pelotas.</p>
+          <p>Tatuagem e piercing com identidade, técnica e atitude em Pelotas.</p>
         </div>
         <div class="footer-links">
-          <div class="footer-col"><strong>Explore</strong><a href="#estudio">O estúdio</a><a href="#equipe">Artistas</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a></div>
+          <div class="footer-col"><strong>Explore</strong><a href="#estudio">O estúdio</a><a href="#equipe">Especialidades</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a></div>
           <div class="footer-col"><strong>Converse</strong><a href="#orcamento">Solicitar orçamento</a><a href="https://www.instagram.com/kalafrio.co/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#contato">Localização</a></div>
         </div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> Studio Kalafrio. Todos os direitos reservados.</span><span class="footer-credit">Feito com cuidado para a sua próxima história.</span></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Studio Kalafrio. Todos os direitos reservados.</span><span class="footer-credit">Identidade, técnica e atitude.</span></div>
     </div>
   </footer>
 
@@ -504,7 +523,7 @@
   <script>
     (() => {
       "use strict";
-      const ARTISTS = ["Amanda", "Vortex", "Adam", "Nana", "Max", "GioInk", "Karol", "Nando", "Jujulz"];
+      const SPECIALTIES = ["Tattoo", "Blackwork", "Piercing", "Fineline", "Realismo", "Oriental"];
       const INSTAGRAM = "https://www.instagram.com/kalafrio.co/";
       const $ = (selector, root = document) => root.querySelector(selector);
       const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -515,7 +534,7 @@
       const filters = $("#artistFilters");
       const gallery = $("#galleryGrid");
 
-      ARTISTS.forEach((name, index) => {
+      SPECIALTIES.forEach((name, index) => {
         const card = document.createElement("article");
         card.className = "artist-card";
         const number = document.createElement("span");
@@ -527,7 +546,7 @@
         const meta = document.createElement("div");
         meta.className = "artist-meta";
         const label = document.createElement("span");
-        label.textContent = "Artista do estúdio";
+        label.textContent = "Especialidade";
         const arrow = document.createElement("span");
         arrow.className = "artist-arrow";
         arrow.setAttribute("aria-hidden", "true");
@@ -557,7 +576,7 @@
       const allFilter = document.createElement("button");
       allFilter.type = "button";
       allFilter.className = "filter";
-      allFilter.textContent = "Todos os artistas";
+      allFilter.textContent = "Todas as especialidades";
       allFilter.setAttribute("aria-pressed", "true");
       allFilter.addEventListener("click", () => {
         $$(".filter", filters).forEach((button) => button.setAttribute("aria-pressed", String(button === allFilter)));
@@ -571,17 +590,17 @@
         const empty = document.createElement("div");
         empty.style.cssText = "grid-column:1/-1;padding:60px 25px;border:1px solid rgba(9,9,9,.18);text-align:center;background:rgba(255,255,255,.16)";
         const title = document.createElement("p");
-        title.style.cssText = "font:italic 500 clamp(1.8rem,4vw,3rem) 'Playfair Display',serif;color:#241d19;margin:0 0 12px";
+        title.style.cssText = "font:italic 500 clamp(1.8rem,4vw,3rem) 'Playfair Display',serif;color:#101820;margin:0 0 12px";
         title.textContent = name ? `Os trabalhos de ${name} chegam em breve.` : "O portfólio está sendo preparado.";
         const copy = document.createElement("p");
         copy.style.cssText = "max-width:420px;margin:0 auto;color:#716a62;font-size:12px";
-        copy.textContent = "Enquanto isso, visite o Instagram do estúdio para conhecer os trabalhos e conversar com a equipe.";
+        copy.textContent = "Acompanhe o Instagram do estúdio para ver novidades e conversar com a equipe.";
         const link = document.createElement("a");
         link.href = INSTAGRAM;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.textContent = "Ver Instagram do estúdio ↗";
-        link.style.cssText = "display:inline-block;margin-top:20px;color:#762c39;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px";
+        link.textContent = "Ver Instagram ↗";
+        link.style.cssText = "display:inline-block;margin-top:20px;color:#2167a5;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px";
         empty.append(title, copy, link);
         gallery.append(empty);
       }
