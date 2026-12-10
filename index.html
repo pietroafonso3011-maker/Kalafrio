@@ -269,6 +269,14 @@
     .button--wine:hover{background:#79c4f5;border-color:#79c4f5;color:#07101a}
     .eyebrow::before,.hero-note::before{background:#79c4f5}
     .manifesto blockquote em,.display em,.studio-copy h2 em,.piercing-copy h2 em,.quote-aside h2 em,.contact-copy h2 em{color:#2167a5}
+
+    .artists-grid{grid-template-columns:repeat(3,1fr);background:rgba(121,196,245,.18)}
+    .artist-card{min-height:300px;border:1px solid rgba(121,196,245,.14)}
+    .artist-card .artist-name{text-transform:uppercase;letter-spacing:-.04em}
+    .artist-meta span:first-child{color:#2167a5}
+    .quote-form .field select,.quote-form .field input,.quote-form .field textarea{border-radius:2px}
+    .quote-form .file-field input{border:1px dashed rgba(121,196,245,.42);padding:14px}
+    @media(max-width:760px){.artists-grid{grid-template-columns:1fr}.artist-card{min-height:230px}}
   </style>
 </head>
 <body>
@@ -285,7 +293,7 @@
       </button>
       <nav class="nav" id="mainNav" aria-label="Navegação principal">
         <a href="#estudio">O estúdio</a><a href="#equipe">Especialidades</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a><a href="#contato">Contato</a>
-        <a class="button nav-cta" href="#orcamento">Solicitar orçamento <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></a>
+        <a class="button nav-cta" href="#orcamento">Agendar agora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></a>
       </nav>
     </div>
   </header>
@@ -396,8 +404,8 @@
     <section class="section" id="equipe">
       <div class="container">
         <div class="section-head">
-          <div><div class="eyebrow">Quem cria</div><h2>Conheça o <em>estúdio.</em></h2></div>
-          <p>Uma identidade forte, atendimento próximo e projetos pensados para marcar a sua história.</p>
+          <div><div class="eyebrow">Quem cria</div><h2>Nossos <em>artistas.</em></h2></div>
+          <p>Kevin, Lucas e Ruan. Cada artista com uma linguagem própria para transformar a sua ideia em trabalho de verdade.</p>
         </div>
         <div class="artists-grid" id="artistsGrid" aria-label="Especialidades do Studio Kalafrio"></div>
       </div>
@@ -456,15 +464,19 @@
     <section class="section quote-section" id="orcamento">
       <div class="container quote-layout">
         <div class="quote-aside reveal">
-          <div class="eyebrow">Seu próximo projeto</div>
-          <h2>Vamos tirar sua ideia do <em>papel?</em></h2>
-          <p>Conte o que você imagina. A equipe organiza as informações e orienta você sobre o melhor caminho para o projeto.</p>
+          <div class="eyebrow">Agendamento</div>
+          <h2>Vamos colocar sua ideia na <em>pele?</em></h2>
+          <p>Escolha o artista, o modelo da tattoo e envie as informações do seu projeto. A equipe retorna para confirmar os detalhes.</p>
           <div class="quote-small">O valor e a disponibilidade são definidos após avaliação do projeto.</div>
         </div>
         <form class="quote-form reveal" id="quoteForm">
           <div class="form-row">
-            <div class="field"><label for="artist">Profissional</label><select id="artist" name="artist" required><option value="">Escolha uma especialidade</option></select></div>
+            <div class="field"><label for="artist">Artista</label><select id="artist" name="artist" required><option value="">Escolha o artista</option></select></div>
             <div class="field"><label for="kind">Atendimento</label><select id="kind" name="kind" required><option value="">Selecione</option><option>Tatuagem</option><option>Piercing</option></select></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="model">Modelo / estilo da tattoo</label><select id="model" name="model" required><option value="">Escolha o estilo</option><option>Realismo</option><option>Blackwork</option><option>Oriental</option><option>Fine line</option><option>Tradicional</option><option>Outro / ainda não sei</option></select></div>
+            <div class="field"><label for="referenceName">Referência</label><input id="referenceName" name="referenceName" placeholder="Nome ou tema do desenho" maxlength="120"></div>
           </div>
           <div class="form-row">
             <div class="field"><label for="clientName">Seu nome</label><input id="clientName" name="name" autocomplete="name" placeholder="Como podemos chamar você?" required maxlength="90"></div>
@@ -475,8 +487,8 @@
             <div class="field"><label for="size">Tamanho aproximado</label><input id="size" name="size" placeholder="Ex.: 10 cm"></div>
             <div class="field"><label for="bodyPlace">Local do corpo</label><input id="bodyPlace" name="bodyPlace" placeholder="Ex.: antebraço"></div>
           </div>
-          <div class="field file-field"><label for="reference">Imagem de referência (opcional)</label><input id="reference" type="file" accept="image/jpeg,image/png,image/webp"><span class="file-note">A imagem fica apenas neste dispositivo. Ela não é enviada automaticamente. Anexe-a diretamente ao conversar com o estúdio.</span></div>
-          <div class="form-actions"><button class="button button--wine" type="submit">Preparar meu pedido <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></button><span class="form-status" id="formStatus" role="status" aria-live="polite">Preencha os campos obrigatórios.</span></div>
+          <div class="field file-field"><label for="reference">Imagem de referência (opcional)</label><input id="reference" name="reference" type="file" accept="image/jpeg,image/png,image/webp"><span class="file-note">A imagem não é enviada automaticamente pelo site. Ao abrir a conversa, anexe o arquivo junto com o briefing.</span></div>
+          <div class="form-actions"><button class="button button--wine" type="submit">Enviar briefing de agendamento <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h11M10 4l6 6-6 6"/></svg></button><span class="form-status" id="formStatus" role="status" aria-live="polite">Preencha os campos obrigatórios.</span></div>
         </form>
       </div>
     </section>
@@ -507,8 +519,8 @@
           <p>Tatuagem e piercing com identidade, técnica e atitude em Pelotas.</p>
         </div>
         <div class="footer-links">
-          <div class="footer-col"><strong>Explore</strong><a href="#estudio">O estúdio</a><a href="#equipe">Especialidades</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a></div>
-          <div class="footer-col"><strong>Converse</strong><a href="#orcamento">Solicitar orçamento</a><a href="https://www.instagram.com/kalafrio.co/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#contato">Localização</a></div>
+          <div class="footer-col"><strong>Explore</strong><a href="#estudio">O estúdio</a><a href="#equipe">Nossos artistas</a><a href="#trabalhos">Trabalhos</a><a href="#piercing">Piercing</a></div>
+          <div class="footer-col"><strong>Converse</strong><a href="#orcamento">Agendar agora</a><a href="https://www.instagram.com/kalafrio.co/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#contato">Localização</a></div>
         </div>
       </div>
       <div class="footer-bottom"><span>© <span id="year"></span> Studio Kalafrio. Todos os direitos reservados.</span><span class="footer-credit">Identidade, técnica e atitude.</span></div>
@@ -523,7 +535,11 @@
   <script>
     (() => {
       "use strict";
-      const SPECIALTIES = ["Tattoo", "Blackwork", "Piercing", "Fineline", "Realismo", "Oriental"];
+      const ARTISTS = [
+        { name: "Kevin", specialty: "Realismo" },
+        { name: "Lucas", specialty: "Blackwork" },
+        { name: "Ruan", specialty: "Oriental" }
+      ];
       const INSTAGRAM = "https://www.instagram.com/kalafrio.co/";
       const $ = (selector, root = document) => root.querySelector(selector);
       const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -534,7 +550,8 @@
       const filters = $("#artistFilters");
       const gallery = $("#galleryGrid");
 
-      SPECIALTIES.forEach((name, index) => {
+      ARTISTS.forEach((artist, index) => {
+        const name = artist.name;
         const card = document.createElement("article");
         card.className = "artist-card";
         const number = document.createElement("span");
@@ -546,7 +563,7 @@
         const meta = document.createElement("div");
         meta.className = "artist-meta";
         const label = document.createElement("span");
-        label.textContent = "Especialidade";
+        label.textContent = artist.specialty;
         const arrow = document.createElement("span");
         arrow.className = "artist-arrow";
         arrow.setAttribute("aria-hidden", "true");
@@ -576,7 +593,7 @@
       const allFilter = document.createElement("button");
       allFilter.type = "button";
       allFilter.className = "filter";
-      allFilter.textContent = "Todas as especialidades";
+      allFilter.textContent = "Todos os artistas";
       allFilter.setAttribute("aria-pressed", "true");
       allFilter.addEventListener("click", () => {
         $$(".filter", filters).forEach((button) => button.setAttribute("aria-pressed", String(button === allFilter)));
@@ -664,19 +681,22 @@
           "Olá, Studio Kalafrio! Gostaria de conversar sobre um orçamento.",
           "",
           `Artista: ${data.get("artist")}`,
+          `Modelo / estilo: ${data.get("model")}`,
+          `Referência: ${String(data.get("referenceName") || "").trim() || "A definir"}`,
           `Atendimento: ${data.get("kind")}`,
           `Nome: ${String(data.get("name") || "").trim()}`,
           `Telefone: ${String(data.get("phone") || "").trim()}`,
           `Ideia: ${String(data.get("idea") || "").trim()}`,
           `Tamanho: ${String(data.get("size") || "").trim() || "A definir"}`,
           `Local do corpo: ${String(data.get("bodyPlace") || "").trim() || "A definir"}`,
+          `Imagem anexada: ${data.get("reference")?.name || "Não"}`,
           "",
-          "Enviarei a imagem de referência separadamente, se houver."
+          "Anexar a imagem de referência na conversa, se houver."
         ];
         const brief = lines.join("\n");
         try {
           await navigator.clipboard.writeText(brief);
-          status.textContent = "Briefing copiado. Abra o Instagram e cole a mensagem para iniciar a conversa.";
+          status.textContent = "Briefing copiado. Abra o Instagram, cole a mensagem e anexe a imagem de referência.";
           showToast("Briefing copiado para a área de transferência.");
           window.open(INSTAGRAM, "_blank", "noopener,noreferrer");
         } catch (error) {
